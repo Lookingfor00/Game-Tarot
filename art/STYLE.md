@@ -1,6 +1,6 @@
 # Game-Tarot art style: riso print shop
 
-Status: proposal. It becomes final once the first test card is approved.
+Status: approved on 2026-12-24. The reference is `art/images/arcana_16_la_tour.png` (the leaning tower).
 
 ## Look
 
@@ -35,9 +35,21 @@ If a size is not available, use the closest one with the same orientation and wr
 
 ## References
 
-None yet. Once approved, the first test card becomes the reference for every other image.
+| File | Use |
+|---|---|
+| `art/images/arcana_16_la_tour.png` | Attach it to every request. It sets the inks, grain, line weight, halftone and way of drawing people |
 
-The cards may use traditional tarot symbols, such as a struck tower or a falling crown. The drawings must be original. Do not copy an existing deck or imitate a living artist.
+Take the style from the reference, never its content.
+
+Fix these weaknesses of the reference in new images:
+
+- Dark clothes on the night sky need a clear cream outline, so people stay readable at small size.
+- No stray objects that the request does not mention.
+- The scene goes right to the edges, with no paper border around it.
+
+## Tarot cards
+
+The deck is the 22 major arcana with Rider-Waite-Smith numbering. Each card keeps the traditional symbols listed in its request, so that a tarot reader recognises it. The drawing itself must be original. Do not copy an existing deck or imitate a living artist.
 
 ## Always avoid
 
